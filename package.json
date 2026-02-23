@@ -1,4 +1,6 @@
 {
+  "name": "pl-fan-central",
+  "version": "0.1.0",
   "homepage": "https://yg774850.github.io/pl-fan-central",
   "scripts": {
     "dev": "vite",
